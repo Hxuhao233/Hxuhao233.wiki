@@ -8,8 +8,7 @@ Welcome to the Hxuhao233 wiki!
 这里是代码
 codeeeeeee
  ``` 
-| 
-```
+| ```
 还是代码
 coooooooooooool
 ```|
